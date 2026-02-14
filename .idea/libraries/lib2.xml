@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/rt.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/jfr.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/jce.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/charsets.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/resources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/jsse.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.vscode/Java/java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64/jre/lib/management-agent.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
