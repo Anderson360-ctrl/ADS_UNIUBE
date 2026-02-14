@@ -1,0 +1,115 @@
+{
+    // Use o IntelliSense para saber mais sobre os atributos possíveis.
+    // Focalizar para exibir as descrições dos atributos existentes.
+    // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "FrasesAleatoria",
+            "request": "launch",
+            "mainClass": "FrasesAleatoria",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "FraseAleatoria",
+            "request": "launch",
+            "mainClass": "FraseAleatoria",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "Exercise1c",
+            "request": "launch",
+            "mainClass": "Exercise1c",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "Exercise1b",
+            "request": "launch",
+            "mainClass": "Exercise1b",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "Exercise1a",
+            "request": "launch",
+            "mainClass": "Exercise1a",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "exercise1",
+            "request": "launch",
+            "mainClass": "exercise1",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "ExempolosDeBreak",
+            "request": "launch",
+            "mainClass": "ExempolosDeBreak",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "DooBee",
+            "request": "launch",
+            "mainClass": "DooBee",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "CadastroDeUsuario",
+            "request": "launch",
+            "mainClass": "CadastroDeUsuario",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "java",
+            "name": "BottleSong",
+            "request": "launch",
+            "mainClass": "BottleSong",
+            "projectName": "Anderson360-ctrl_bf596e63"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Iniciar Chrome",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}",
+            "sourceMapPathOverrides": {
+                "/src/*": "${workspaceFolder}/src/*"
+            }
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Iniciar o Servidor Node.js",
+            "program": "${workspaceFolder}\\Pasta de Java Script\\teste_1.js"
+        },
+        {
+            "args": [
+                "--extensionDevelopmentPath=${workspaceFolder}"
+            ],
+            "name": "Iniciar a Extensão",
+            "outFiles": [
+                "${workspaceFolder}/out/**/*.js"
+            ],
+            "preLaunchTask": "npm",
+            "request": "launch",
+            "type": "extensionHost"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Iniciar o Programa",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}\\Pasta de Java Script\\teste_1.js"
+        }
+    ]
+}
